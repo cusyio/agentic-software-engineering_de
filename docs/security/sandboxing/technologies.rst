@@ -199,3 +199,6 @@ Diese Technologie wird auf Docker- und Kubernetes-Plattformen genutzt:
 .. seealso::
    * `WebAssembly on Kubernetes
      <https://www.cncf.io/blog/2024/03/12/webassembly-on-kubernetes-from-containers-to-wasm-part-01/>`_
+   * Simon Willison: `Running the full server-side Datasette Python app in the
+     browser with service workers and Pyodide
+     <https://simonwillison.net/2026/Nov/17/datasette-lite/>`_
